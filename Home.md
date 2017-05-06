@@ -67,10 +67,10 @@ Construct the Kolmogorov Smirnov chart:
 The length of green line is the KS value 
  ![](https://github.com/sijiangdu/Tensorflow/blob/master/credit_card_fraud_detection/creditcard_ks_990_855_4_20_e3.png)
 
-            Figure 2. KS Graph shows the capability of fraud detection.
-            The overall successful rate of this 4 hidden layer neural network is 99.0%.
-            Each hidden layer has 20 output channels (20 neurons). 
-            The KS value (0.855 shows encouraging performance on the fraud detection. 
+        Figure 2. KS Graph shows the capability of fraud detection.
+        The overall successful rate of this 4 hidden layer neural network is 99.0%.
+        Each hidden layer has 20 output channels (20 neurons). 
+        The KS value (0.855 shows encouraging performance on the fraud detection. 
 
 The test are done for many sizes and depths model. However, larger and deeper models do not generate better result.  As the following by layers of 200 neurones.
  ![](https://github.com/sijiangdu/Tensorflow/blob/master/credit_card_fraud_detection/creditcard_ks_980_821_4_200_e3.png)
