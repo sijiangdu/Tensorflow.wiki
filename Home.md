@@ -67,12 +67,16 @@ Construct the Kolmogorov Smirnov chart:
 The length of green line is the KS value 
  ![](https://github.com/sijiangdu/Tensorflow/blob/master/credit_card_fraud_detection/creditcard_ks_990_855_4_20_e3.png)
 
-                Figure 2. KS Graph shows the capability of fraud detection The overall successful rate of this 4 hidden layer neural network is 99.0%.Each hidden layer has 20 output channels (20 neurons). The KS value (0.855 shows encouraging performance on the fraud detection. 
+                Figure 2. KS Graph shows the capability of fraud detection.
+                The overall successful rate of this 4 hidden layer neural network is 99.0%.
+                Each hidden layer has 20 output channels (20 neurons). 
+                The KS value (0.855 shows encouraging performance on the fraud detection. 
 
 The test are done for many sizes and depths model. However, larger and deeper models do not generate better result.  As the following by layers of 200 neurones.
  ![](https://github.com/sijiangdu/Tensorflow/blob/master/credit_card_fraud_detection/creditcard_ks_980_821_4_200_e3.png)
 
-                Figure 3. KS Graph show the result of 4 hidden layers, each layer has 200 neurons. It has almost same performance as the previous 4 layer 20 neuron model. 
+                Figure 3. KS Graph show the result of 4 hidden layers, each layer has 200 neurons. 
+                          It has almost same performance as the previous 4 layer 20 neuron model. 
 
 ## Amazing Result by 0-hidden Layer Test 
  
@@ -81,7 +85,8 @@ Run "train(1,1)", the hidden lay becomes one channel data path direct to output.
   ![](https://github.com/sijiangdu/Tensorflow/blob/master/credit_card_fraud_detection/creditcard_ks_986_906_1_1_e3.png)
 
                            Figure 4. Test Result of One Layer Neural Network 
-                       30 channels input vector is directly map to output by one weight matrix. The result is as good as multi-layer models 
+                       30 channels input vector is directly map to output by one weight matrix. 
+                       The result is as good as multi-layer models 
  
 ## Conclusion 
  
