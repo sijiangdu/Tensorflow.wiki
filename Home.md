@@ -63,7 +63,7 @@ Construct the Kolmogorov Smirnov chart:
 
 The length of green line is the KS value 
 
-  ![](https://github.com/sijiangdu/Tensorflow/blob/master/credit_card_fraud_detection/4_layer_20_Node.jpg)
+ ![](https://github.com/sijiangdu/Tensorflow/blob/master/credit_card_fraud_detection/creditcard_ks_990_855_4_20_e3.png)
  
         Figure 2. KS Graph shows the capability of fraud detection.
 
