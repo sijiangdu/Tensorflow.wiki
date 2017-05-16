@@ -37,6 +37,8 @@ The following is the tensorboard computation graph. There is only one RNN api wr
 The source code is build for Kaggle.com competitions:
 [Digit Recognizer](https://www.kaggle.com/c/digit-recognizer)
 
+![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/bidirectional_rnn_LSTM.jpg?raw=true)
+
 Kaggle.com provides its own MNIST "train.csv" and "test.csv". The program here uses tensorflow input pipe line to stream line the training and testing data from the cvs files. 
 
 There are two flags in the program "train_by_mnist_lib" and "test_by_mnist_lib" set those to "True" to use moist_data as inputs. Otherwise, user need to download the cvs file from [Digit Recognizer](https://www.kaggle.com/c/digit-recognizer).
