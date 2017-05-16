@@ -18,6 +18,9 @@ Experiments are first done by using [dynamic rnn](https://www.tensorflow.org/api
 
 The input sequences are moving forwards is this RNN. Which means the past data segment can provide to the future. But future data cannot go backward to combine with the past segments as inputs. 
 
+Here is the source code:
+[mnist_rnn_lstm.py](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_rnn_lstm.py) 
+
 The result is encouraging. The accuracy is above 98.7% after trained by 60000 samples repeatedly for 5 epochs.  
 As the following:
 
@@ -29,8 +32,16 @@ The following is the tensorboard computation graph. There is only one RNN api wr
  
 # Bidirectional Dynamic RNN
 
+It takes input and builds independent forward and backward RNNs.  This module can be viewed as two dynamic_rnn combined together while not interfere with each other. Therefore the Bidirectional RNN needs two instance of RNN cells, which is the Basic LSTM Cell here.
 
+The source code is build for Kaggle.com competitions:
+[Digit Recognizer](https://www.kaggle.com/c/digit-recognizer)
 
+Kaggle.com provides its own MNIST "train.csv" and "test.csv". The program here uses tensorflow input pipe line to stream line the training and testing data from the cvs files. 
+
+There are two flags in the program "train_by_mnist_lib" and "test_by_mnist_lib" set those to "True" to use moist_data as inputs. Otherwise, user need to download the cvs file from [Digit Recognizer](https://www.kaggle.com/c/digit-recognizer).
+
+The source file is here:
 
 # Visualize the Error Cases
 
