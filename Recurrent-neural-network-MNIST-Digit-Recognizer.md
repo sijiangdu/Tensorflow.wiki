@@ -23,6 +23,9 @@ As the following:
 
 ![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_rnn_LSTM987_step14_cell400_batch3000.png?raw=true)
 
+The following is the tensorboard computation graph. There is only one RNN api wrapper with a LSTM Cell.
+
+![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/dynamic_rnn_LSTM.jpg?raw=true)
  
 # Bidirectional Dynamic RNN
 
