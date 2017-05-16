@@ -50,7 +50,7 @@ The source file is here:
 
 # Visualize the Error Cases
 
-Plotting shows a few the images classified incorrectly.  
+Plotting shows a few the images classified incorrectly.  It shows:  "8" is easy to confused with "6" or "0".  Some of the error occur between  "9" and "4", "7" and "1", "3" and "5",...,etc.
 
 ![Incorrect cases](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/Incorect%20Classifications.png?raw=true)
  
