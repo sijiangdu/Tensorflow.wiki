@@ -43,6 +43,8 @@ Kaggle.com provides its own MNIST "train.csv" and "test.csv". The program here u
 
 There are two flags in the program "train_by_mnist_lib" and "test_by_mnist_lib" set those to "True" to use moist_data as inputs. Otherwise, user need to download the cvs file from [Digit Recognizer](https://www.kaggle.com/c/digit-recognizer).
 
+![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_brnn_LSTM_step14_cell400.png?raw=true)
+
 The source file is here:
 
 # Visualize the Error Cases
