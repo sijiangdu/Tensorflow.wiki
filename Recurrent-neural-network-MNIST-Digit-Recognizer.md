@@ -46,6 +46,7 @@ There are two flags in the program "train_by_mnist_lib" and "test_by_mnist_lib" 
 ![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_brnn_LSTM_step14_cell400.png?raw=true)
 
 The source file is here:
+[mnist_rnn/mnist_brnn_kaggles_cmpt.py](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_brnn_kaggles_cmpt.py)
 
 # Visualize the Error Cases
 
