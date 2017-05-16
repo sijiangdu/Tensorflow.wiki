@@ -32,7 +32,7 @@ The following is the tensorboard computation graph. There is only one RNN api wr
  
 # Bidirectional Dynamic RNN
 
-It takes input and builds independent forward and backward RNNs.  This module can be viewed as two dynamic_rnn combined together while not interfere with each other. Therefore the Bidirectional RNN needs two instance of RNN cells, which is the Basic LSTM Cell here.
+"Bidirectional" means that it takes input and builds independent forward and backward RNNs. This module can be viewed as two dynamic run are combined together. The two parts do not have dependencies with each other.The Bidirectional RNN needs two instance of Basic LSTM Cell here.
 
 The source code is build for Kaggle.com competitions:
 [Digit Recognizer](https://www.kaggle.com/c/digit-recognizer)
