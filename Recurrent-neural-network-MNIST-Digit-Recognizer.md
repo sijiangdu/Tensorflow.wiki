@@ -49,8 +49,7 @@ The source file is here:
 
 # Visualize the Error Cases
 
-The program plotting shows some of the images those are classified incorrectly by the program. Just give an intuition which images are more difficult to learn and classify. 
- 
+Plotting shows a few the images classified incorrectly.  
 
 ![Incorrect cases](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/Incorect%20Classifications.png?raw=true)
  
