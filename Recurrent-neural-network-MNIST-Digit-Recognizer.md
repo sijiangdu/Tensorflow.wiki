@@ -1,12 +1,38 @@
-Achieving 99.2% Accuracy by Using Tensorflow Bidirectional Recurrent Neural Network
+# Achieving 99.2% Accuracy by Using Tensorflow Bidirectional Recurrent Neural Network
 
-This program is to challenge the famous MNIST problem. The may 2017 latest wikipedia page  (https://en.wikipedia.org/wiki/MNIST_database) shows the best performance on this problem is error rate 0.21:  
+This program is to challenge the famous MNIST problem. The latest wikipedia page (May 2017)  (https://en.wikipedia.org/wiki/MNIST_database) shows the best performance on this problem is error rate 0.21:  
 "....Also, the Parallel Computing Center (Khmelnitskiy, Ukraine) obtained an ensemble of only 5 convolutional neural networks which performs on MNIST at 0.21 percent error rate.", which is using convolutional neural network (CNN).
 This tensorflow program is using bidirectional recurrent neural network (RNN) modules. Experiments shows that the recognizer can consistently achieve high performance of 99.2% accuracy. 
 
+# My Approach
+
 The recognizer is a simple implementation of [tf.nn.bidirectional_dynamic_rnn ](https://www.tensorflow.org/api_docs/python/tf/nn/bidirectional_dynamic_rnn)
+
  
-The implementation does not have extra data preprocessing, feature selection or injection of special case handling. The Tensorflow RNN module can learn the patten all by itself. 
+The implementation does not have extra data preprocessing or injection of code for special cases. The Tensorflow RNN module can efficiently learn the data patten within 10 epochs.
+
+ 
+# Dynamic RNN
+
+Experiments are first done by using [dynamic rnn](https://www.tensorflow.org/api_docs/python/tf/nn/dynamic_rnn) 
+
+The input sequences are moving forwards is this RNN. Which means the past data segment can provide to the future. But future data cannot go backward to combine with the past segments as inputs. 
+
+The result is encouraging. The accuracy is above 98.7% after trained by 60000 samples repeatedly for 5 epochs.  
+As the following:
+
+![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_rnn_LSTM987_step14_cell400_batch3000.png?raw=true)
+
+ 
+# Bidirectional Dynamic RNN
 
 
+
+
+# Visualize the Error Cases
+
+The program plotting shows some of the images those are classified incorrectly by the program. Just give an intuition which images are more difficult to learn and classify. 
+ 
+
+![Incorrect cases](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/Incorect%20Classifications.png?raw=true)
  
