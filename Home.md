@@ -1,4 +1,5 @@
-[Credit Card Fraud Detection](https://github.com/sijiangdu/Tensorflow/wiki/Credit Card Fraud Detection)
+ 
+[Credit-Card-Fraud-Detection (99%)](https://github.com/sijiangdu/Tensorflow/wiki/Credit-Card-Fraud-Detection)
 # Tensorflow Multiple Layer Neural Network for Credit Card Fraud Detection   
 -- by Sijiang Du, May 2017 
  
