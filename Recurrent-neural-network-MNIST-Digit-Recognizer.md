@@ -24,7 +24,7 @@ Here is the source code:
 The result is encouraging. The accuracy is above 98.7% after trained by 60000 samples repeatedly for 5 epochs.  
 As the following:
 
-![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_rnn_LSTM987_step14_cell400_batch3000.png?raw=true)
+![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_brnn_LSTM.png?raw=true?raw=true)
 
 The following is the tensorboard computation graph. There is only one RNN api wrapper with a LSTM Cell.
 
@@ -43,7 +43,7 @@ Kaggle.com provides its own MNIST "train.csv" and "test.csv". The program here u
 
 There are two flags in the program "train_by_mnist_lib" and "test_by_mnist_lib" set those to "True" to use moist_data as inputs. Otherwise, user need to download the cvs file from [Digit Recognizer](https://www.kaggle.com/c/digit-recognizer).
 
-![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_brnn_LSTM_step14_cell400.png?raw=true)
+![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_brnn_LSTM.png?raw=true)
 
 The source file is here:
 [mnist_rnn/mnist_brnn_kaggles_cmpt.py](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_brnn_kaggles_cmpt.py)
