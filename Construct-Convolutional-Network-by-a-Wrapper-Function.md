@@ -1,6 +1,6 @@
 # Source code:
 [mnist_cnn_kaggles_cmpt.py](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_cnn_kaggles_cmpt.py)
-# Achieving 99.4% Accuracy by Using Tensorflow Bidirectional Recurrent Neural Network
+# Achieving 99.6% Accuracy by Using Tensorflow Bidirectional Recurrent Neural Network
 
 This program is to challenge the famous MNIST problem. The latest wikipedia page (May 2017)  (https://en.wikipedia.org/wiki/MNIST_database) shows the best performance on this problem is error rate 0.21:  
 "....Also, the Parallel Computing Center (Khmelnitskiy, Ukraine) obtained an ensemble of only 5 convolutional neural networks which performs on MNIST at 0.21 percent error rate.", which is using convolutional neural network (CNN).
