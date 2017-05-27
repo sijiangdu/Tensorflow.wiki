@@ -28,4 +28,8 @@ Plotting shows a few the images classified incorrectly.  It shows:  "8" is easy 
 
 # Tensorflow Input Pipeline
  
+The source code provides examples to use tensorflow input pipeline. 
+Most other python programs doing mnist recognizer are using numpy to load the data and shuffle the inputs.
+The tensorflow input pipeline is a more delicate mechanism to organize inputs from multiple files. Together with the tensorflow CSV file reader, the sample program shows how to repeatedly feed the training/testing data with the shuffled or non-shuffle input Queue.   
+  
 ![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/Input_pipeline.jpg?raw=true)
