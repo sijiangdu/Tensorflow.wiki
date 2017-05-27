@@ -14,6 +14,8 @@ The variable "n_conv" defines the number of convolution layer being added. The 2
 The program provided an emxaple how to construct a CNN with a sigle parameter and add multiple conv layers accordingly in the while loop.
 Two-layer "n_conv = 2" is the default value. The vaiable value can be changed to larger number to construct a much deeper network in the CNN_Wrapper function.
 
+The following shows a 4-layer Conv network.
+
 ![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_cnn_4_layer.jpg?raw=true)
 
 # Result - 99.6% Accuracy
