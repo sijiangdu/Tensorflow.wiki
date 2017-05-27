@@ -24,7 +24,7 @@ Here is the source code:
 The result is encouraging. The accuracy is above 98.7% after trained by 60000 samples repeatedly for 5 epochs.  
 As the following:
 
-![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_brnn_LSTM.png?raw=true?raw=true)
+![](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_brnn_LSTM.png?raw=true?raw=true)
 
 The following is the tensorboard computation graph. There is only one RNN api wrapper with a LSTM Cell.
 
