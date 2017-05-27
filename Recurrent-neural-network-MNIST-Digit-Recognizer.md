@@ -1,3 +1,6 @@
+# Source code:
+[mnist_rnn_lstm.py](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_rnn_lstm.py) 
+
 # Achieving 99.2% Accuracy by Using Tensorflow Bidirectional Recurrent Neural Network
 
 This program is to challenge the famous MNIST problem. The latest wikipedia page (May 2017)  (https://en.wikipedia.org/wiki/MNIST_database) shows the best performance on this problem is error rate 0.21:  
@@ -18,8 +21,6 @@ Experiments are first done by using [dynamic rnn](https://www.tensorflow.org/api
 
 The input sequences are moving forwards is this RNN. Which means the past data segment can provide to the future. But future data cannot go backward to combine with the past segments as inputs. 
 
-Here is the source code:
-[mnist_rnn_lstm.py](https://github.com/sijiangdu/Tensorflow/blob/master/mnist_rnn/mnist_rnn_lstm.py) 
 
 The result is encouraging. The accuracy is above 98.7% after trained by 60000 samples repeatedly for 5 epochs.  
 As the following:
