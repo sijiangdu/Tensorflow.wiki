@@ -1,4 +1,4 @@
-[Example to Construct Convolutional Network by a Wrapper Function (99.3%)](https://github.com/sijiangdu/Tensorflow/wiki/Construct-Convolutional-Network-by-a-Wrapper-Function)
+[Example to Construct Convolutional Network by a Wrapper Function (99.6%)](https://github.com/sijiangdu/Tensorflow/wiki/Construct-Convolutional-Network-by-a-Wrapper-Function)
 
 [Bidirectional Recurrent Neural Network - MNIST Digit Recognizer (99.2%)](https://github.com/sijiangdu/Tensorflow/wiki/Recurrent-neural-network-MNIST-Digit-Recognizer)
 
